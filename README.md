@@ -1,6 +1,6 @@
 ### Hi, I'm Ahmed Amine Tiffrent
 
-Computer Science engineer (ESI-SBA, Algeria) with an MSc in User Experience Design (University of Brighton, Distinction), based in Brighton, UK.
+Computer Science engineer (ESI-SBA, Algeria) with an MSc in User Experience Design (University of Brighton, Distinction), based in London, UK.
 
 I look at how a process works today, find the manual steps, build tools that remove them and measure whether the change worked.
 
@@ -8,7 +8,7 @@ I look at how a process works today, find the manual steps, build tools that rem
 
 - **[Jeff-winter](https://github.com/ahmed-tiffrent/Jeff-winter)** (client project): a Node.js script that pulls blog posts from a Squarespace site, cleans them into structured records and loads them into an Algolia index. GitHub Actions runs it every week, so nobody has to update the index by hand.
 - **[jeff-newsletter-tool](https://github.com/ahmed-tiffrent/jeff-newsletter-tool)** (client project, [live](https://jeff-newsletter-tool.netlify.app/)): a web tool that collects Industry 4.0 event news from Google News, lets the client shortlist stories and add commentary, and exports the shortlist to Excel.
-- **[tssc-shopify](https://github.com/ahmed-tiffrent/tssc-shopify)** (internship): a Cloudflare Worker that adds recycled sequin waste to stock after each order and syncs the catalogue to Etsy, plus scripts that audit the Google Merchant feed and reconcile products, pricing and stock.
+- **[tssc-shopify](https://github.com/ahmed-tiffrent/tssc-shopify)** (The Sustainable Sequin Company, part-time role): a Cloudflare Worker that adds recycled sequin waste to stock after each order and syncs the catalogue to Etsy, plus scripts that audit the Google Merchant feed and reconcile products, pricing and stock.
 - **[job-radar](https://github.com/ahmed-tiffrent/job-radar)**: a Next.js and Supabase tracker that pulls live vacancies from the Adzuna API, scores fit with schema-checked AI output and tracks each application.
 - **[feedback-aggregator](https://github.com/ahmed-tiffrent/feedback-aggregator)** ([live](https://feedback-aggregator.a-tiffrent1-45c.workers.dev/)): a Cloudflare Worker that labels product feedback by sentiment, theme and urgency, scores its priority and shows totals on a dashboard.
 - **[content-tool](https://github.com/ahmed-tiffrent/content-tool)**: Python scripts that check and publish scheduled posts to LinkedIn, X and Instagram through their APIs.
